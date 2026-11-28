@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "engagement": 1593,
+    "assessment": 16,
+    "pacing": 1789,
+    "human": 332
+  },
+  "rows": [
+    {
+      "epsilon": 2.0,
+      "reference_counts": {
+        "engagement": 1593,
+        "assessment": 16,
+        "pacing": 1789,
+        "human": 332
+      },
+      "discordance": 0.5124589957739493,
+      "runs": 500
+    },
+    {
+      "epsilon": 8.0,
+      "reference_counts": {
+        "engagement": 1593,
+        "assessment": 16,
+        "pacing": 1789,
+        "human": 332
+      },
+      "discordance": 0.24828810901885368,
+      "runs": 500
+    }
+  ]
+}

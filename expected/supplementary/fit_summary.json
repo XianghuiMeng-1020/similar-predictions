@@ -1,0 +1,7 @@
+{
+  "rows": 12500,
+  "success_true": 12500,
+  "finite_predictions": 12500,
+  "max_grad_norm": 2.863543364182891e-05,
+  "warning_rows": 12500
+}

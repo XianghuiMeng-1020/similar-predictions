@@ -1,0 +1,68 @@
+{
+  "cohort": {
+    "raw_registration_records": 32593,
+    "student_info_rows": 32593,
+    "student_registration_rows": 32593,
+    "excluded_unregistration_on_or_before_day_27": 5040,
+    "excluded_on_day_27": 170,
+    "excluded_before_day_27": 4870,
+    "eligible_registration_records": 27553,
+    "excess_registrations_removed": 2704,
+    "learners_with_more_than_one_eligible_registration": 2583,
+    "max_eligible_registrations": 5,
+    "retained_by_rule": 24849,
+    "retained_in_grid": 24849,
+    "unique_grid_learners": 24849,
+    "grid_matches_rule": true,
+    "retained_registered_after_day_27": 14,
+    "retained_registration_missing": 6,
+    "retained_registration_after_day_0": 205,
+    "module_presentation_combinations": 22,
+    "fold_prediction_max_abs_gap": 0.0,
+    "train_test_id_overlaps": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fold_assignment_matches_stored_reference": true
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "n_test": 4970,
+      "n_train": 19879,
+      "adverse_rate": 0.4303822937625755,
+      "module_presentations": 22
+    },
+    {
+      "fold": 1,
+      "n_test": 4970,
+      "n_train": 19879,
+      "adverse_rate": 0.4374245472837022,
+      "module_presentations": 22
+    },
+    {
+      "fold": 2,
+      "n_test": 4970,
+      "n_train": 19879,
+      "adverse_rate": 0.4277665995975855,
+      "module_presentations": 22
+    },
+    {
+      "fold": 3,
+      "n_test": 4970,
+      "n_train": 19879,
+      "adverse_rate": 0.43822937625754527,
+      "module_presentations": 22
+    },
+    {
+      "fold": 4,
+      "n_test": 4969,
+      "n_train": 19880,
+      "adverse_rate": 0.421614006842423,
+      "module_presentations": 22
+    }
+  ]
+}

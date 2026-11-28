@@ -1,0 +1,22 @@
+{
+  "auc": 0.730767631404025,
+  "brier": 0.20391795954962935,
+  "reference_alerts": 3730,
+  "direction_counts": {
+    "engagement": 1145,
+    "assessment": 16,
+    "pacing": 2237,
+    "human": 332
+  },
+  "human_reasons": {
+    "nonpositive": 332,
+    "tie": 0,
+    "substantive": 3398
+  },
+  "direction_proportions": {
+    "engagement": 0.306970509383378,
+    "assessment": 0.004289544235924933,
+    "pacing": 0.5997319034852547,
+    "human": 0.08900804289544235
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "studentInfo_rows": 32593,
+  "registration_rows_after_merge": 32593,
+  "early_unregistration_rows": 5040,
+  "early_unregistration_learners": 4692,
+  "early_adverse_rows": 5040,
+  "eligible_rows": 27553,
+  "eligible_learners": 24849,
+  "learners_with_multiple_eligible": 2583,
+  "max_eligible_registrations": 5,
+  "excess_rows_removed": 2704,
+  "final_n": 24849,
+  "final_adverse": 10712,
+  "final_adverse_rate": 0.4310837458247817,
+  "observed_max_l2": 0.6871769052619308,
+  "theoretical_l2": 1.0,
+  "early_withdrawn_rows": 5032,
+  "early_fail_rows": 8,
+  "unregistered_on_day_27": 170,
+  "unregistered_before_day_27": 4870,
+  "estimand": "Learners still registered after day 27; the model does not apply to registrations that ended during the observation window."
+}
